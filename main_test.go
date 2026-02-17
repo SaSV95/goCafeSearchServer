@@ -55,8 +55,8 @@ func TestCafeCount(t *testing.T) {
 	handler := http.HandlerFunc(mainHandle)
 
 	requests := []struct {
-		count int // передаваемое значение count
-		want  int // ожидаемое количество кафе в ответе
+		count int
+		want  int
 	}{
 		{count: 0, want: 0},
 		{count: 1, want: 1},
